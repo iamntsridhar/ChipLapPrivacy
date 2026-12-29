@@ -56,6 +56,4 @@ If the game starts to use data in a different way, we will update this page and 
 
 ## Contact
 
-For questions and deletion requests, open an issue here: [github.com/iamntsridhar/ChipLapPrivacy/issues](https://github.com/iamntsridhar/ChipLapPrivacy/issues)
-
-Issues are public, so please do not write private information in them.
+For questions and deletion requests, email us at [tirumalasridhar.nalla@gmail.com](mailto:tirumalasridhar.nalla@gmail.com).
