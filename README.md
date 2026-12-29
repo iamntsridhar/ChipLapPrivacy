@@ -2,7 +2,7 @@
 
 **Effective date:** 30 December 2026
 
-This policy is for **Chip Lab**, a learning game for Meta Quest headsets (app ID `com.nts.chiplab`). It explains what data the game uses, how it is used, why, and how you can delete it. In this policy, "we" means the developer of Chip Lab.
+This policy is for **Chip Lab**, a learning game for Meta Quest headsets (app ID `com.nts.chiplab`). It explains what data the game uses, how it is used, why, and how you can delete it. In this policy, "we" means **NTS**, the developer of Chip Lab.
 
 ## In short
 
@@ -56,4 +56,4 @@ If the game starts to use data in a different way, we will update this page and 
 
 ## Contact
 
-For questions and deletion requests, email us at [tirumalasridhar.nalla@gmail.com](mailto:tirumalasridhar.nalla@gmail.com).
+For questions and deletion requests, email NTS at [tirumalasridhar.nalla@gmail.com](mailto:tirumalasridhar.nalla@gmail.com).
