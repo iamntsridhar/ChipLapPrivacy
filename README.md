@@ -21,14 +21,11 @@ This policy is for **Chip Lab**, a learning game for Meta Quest headsets (app ID
 
 The game does not ask for permission to use the microphone, the cameras, your location, your contacts or your files. It does not use eye, face or body tracking.
 
-## Internet use, Unity and Meta
+## Internet use and Meta
 
-Chip Lab is made with the Unity engine and the Meta XR SDK. The app includes the Android internet permission. The game's own code does not use the internet and does not send data to us.
+Chip Lab does not have the Android internet permission, so the app cannot connect to the internet by itself. You can play it offline. Unity Analytics, Unity Ads and Unity crash reporting are turned off.
 
-We have turned off Unity Analytics, Unity Ads and Unity crash reporting in this game. Software from Unity and Meta that is part of the app may still send limited technical information directly to those companies. Examples are the headset model, system version, app version, performance information and IP address. They use it to run, secure and improve their products, under their own policies:
-
-- [Unity privacy policy for players and app users](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-- [Meta privacy policy](https://www.meta.com/legal/privacy-policy/)
+The game runs on Meta's headset software and includes the Meta XR SDK. Meta may collect technical information through its headset software, such as the headset model, system version, app version and performance information. Meta uses it under its own policy: [Meta privacy policy](https://www.meta.com/legal/privacy-policy/).
 
 When you get the game from the Meta store, Meta handles your account, the download and any payment. Meta may show us general statistics, such as the number of downloads, ratings or crashes.
 
@@ -40,7 +37,7 @@ We do not sell, rent or share your personal data. We do not receive your progres
 
 Progress and settings stay on your headset until you delete them. To delete them, **uninstall Chip Lab** from your headset. This removes the data that the game saved there.
 
-We do not hold a copy of this data, so there is nothing for us to delete on a server. If you have a question about deletion, or want to make a deletion request, contact us as described below. For data held by Unity or Meta, please use the privacy pages linked above.
+We do not hold a copy of this data, so there is nothing for us to delete on a server. If you have a question about deletion, or want to make a deletion request, contact us as described below. For data held by Meta, please use the Meta privacy policy linked above.
 
 ## Children
 
